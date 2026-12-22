@@ -15,74 +15,115 @@
 
 ### 자주 사용하는 기술
 
-<p>
-  <img width="157" alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />&nbsp;<img width="106" alt="React" src="https://img.shields.io/badge/React-202D3D?style=flat-square&logo=react&logoColor=61DAFB" />
-  <img width="121" alt="Next.js" src="https://img.shields.io/badge/Next.js-121820?style=flat-square&logo=nextdotjs&logoColor=white" />&nbsp;<img width="182" alt="Flutter / Dart" src="https://img.shields.io/badge/Flutter_%2F_Dart-02569B?style=flat-square&logo=flutter&logoColor=white" />
-</p>
+<table>
+<tr>
+  <td width="64"><strong>웹&nbsp;·&nbsp;앱</strong></td>
+  <td width="642">
+    <img align="middle" width="113" alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+    <img align="middle" width="77" alt="React" src="https://img.shields.io/badge/React-202D3D?style=flat-square&logo=react&logoColor=61DAFB" />
+    <img align="middle" width="87" alt="Next.js" src="https://img.shields.io/badge/Next.js-121820?style=flat-square&logo=nextdotjs&logoColor=white" />
+    <img align="middle" width="131" alt="Flutter / Dart" src="https://img.shields.io/badge/Flutter_%2F_Dart-02569B?style=flat-square&logo=flutter&logoColor=white" />
+  </td>
+</tr>
+<tr>
+  <td width="64"><strong>서버</strong></td>
+  <td width="642">
+    <img align="middle" width="69" alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+    <img align="middle" width="121" alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-39752A?style=flat-square&logo=springboot&logoColor=white" />
+    <img align="middle" width="87" alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+    <img align="middle" width="87" alt="Django" src="https://img.shields.io/badge/Django-0C6045?style=flat-square&logo=django&logoColor=white" />
+  </td>
+</tr>
+<tr>
+  <td width="64"><strong>데이터</strong></td>
+  <td width="642">
+    <img align="middle" width="118" alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-355F88?style=flat-square&logo=postgresql&logoColor=white" />
+    <img align="middle" width="105" alt="Supabase" src="https://img.shields.io/badge/Supabase-14563F?style=flat-square&logo=supabase&logoColor=62F3AB" />
+  </td>
+</tr>
+<tr>
+  <td width="64"><strong>배포</strong></td>
+  <td width="642">
+    <img align="middle" width="46" alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" />
+    <img align="middle" width="87" alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  </td>
+</tr>
+</table>
 
 ### 프로젝트에서 사용해 본 기술과 도구
 
-<p>
-  <strong>웹</strong><br>
-  <img width="102" alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=20232A" />
-  <img width="59" alt="Vite" src="https://img.shields.io/badge/Vite-6244BD?style=flat-square&logo=vite&logoColor=white" />
-  <img width="140" alt="TanStack Query" src="https://img.shields.io/badge/TanStack_Query-BA2341?style=flat-square&logo=reactquery&logoColor=white" />
-  <img width="119" alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-087C99?style=flat-square&logo=tailwindcss&logoColor=white" />
-  <img width="66" alt="Emotion" src="https://img.shields.io/badge/Emotion-A53884?style=flat-square" />
-  <img width="102" alt="Storybook" src="https://img.shields.io/badge/Storybook-CF2061?style=flat-square&logo=storybook&logoColor=white" />
-</p>
-
-<p>
-  <strong>모바일</strong><br>
-  <img width="71" alt="Riverpod" src="https://img.shields.io/badge/Riverpod-1267A5?style=flat-square" />
-  <img width="47" alt="BLoC" src="https://img.shields.io/badge/BLoC-23466E?style=flat-square" />
-  <img width="116" alt="React Native" src="https://img.shields.io/badge/React_Native-202D3D?style=flat-square&logo=react&logoColor=61DAFB" />
-  <img width="66" alt="Expo" src="https://img.shields.io/badge/Expo-15233D?style=flat-square&logo=expo&logoColor=white" />
-  <img width="71" alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7340D4?style=flat-square&logo=kotlin&logoColor=white" />
-  <img width="150" alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack_Compose-184A43?style=flat-square&logo=jetpackcompose&logoColor=79E3B3" />
-</p>
-
-<p>
-  <strong>데스크톱</strong><br>
-  <img width="88" alt="Electron" src="https://img.shields.io/badge/Electron-29374B?style=flat-square&logo=electron&logoColor=9FEAF9" />&nbsp;<img width="68" alt="Tauri" src="https://img.shields.io/badge/Tauri-193749?style=flat-square&logo=tauri&logoColor=48C8DB" />
-  <img width="64" alt="Rust" src="https://img.shields.io/badge/Rust-27272A?style=flat-square&logo=rust&logoColor=white" />&nbsp;<img width="208" alt="Chrome DevTools Protocol" src="https://img.shields.io/badge/Chrome_DevTools_Protocol-1967C4?style=flat-square&logo=googlechrome&logoColor=white" />
-</p>
-
-<p>
-  <strong>서버</strong><br>
-  <img width="80" alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img width="80" alt="Django" src="https://img.shields.io/badge/Django-0C6045?style=flat-square&logo=django&logoColor=white" />
-  <img width="61" alt="DRF" src="https://img.shields.io/badge/DRF-92232B?style=flat-square&logo=django&logoColor=white" />
-  <img width="64" alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-  <img width="112" alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-39752A?style=flat-square&logo=springboot&logoColor=white" />
-  <img width="78" alt="Flyway" src="https://img.shields.io/badge/Flyway-C32424?style=flat-square&logo=flyway&logoColor=white" />
-</p>
-
-<p>
-  <strong>데이터</strong><br>
-  <img width="109" alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-355F88?style=flat-square&logo=postgresql&logoColor=white" />&nbsp;<img width="78" alt="SQLite" src="https://img.shields.io/badge/SQLite-074E79?style=flat-square&logo=sqlite&logoColor=white" />
-  <img width="97" alt="Supabase" src="https://img.shields.io/badge/Supabase-14563F?style=flat-square&logo=supabase&logoColor=62F3AB" />&nbsp;<img width="90" alt="Firebase" src="https://img.shields.io/badge/Firebase-A43809?style=flat-square&logo=firebase&logoColor=FFCF46" />
-</p>
-
-<p>
-  <strong>배포</strong><br>
-  <img width="42" alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" />
-  <img width="80" alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-  <img width="131" alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-1763C7?style=flat-square&logo=githubactions&logoColor=white" />
-  <img width="83" alt="Jenkins" src="https://img.shields.io/badge/Jenkins-AF3433?style=flat-square&logo=jenkins&logoColor=white" />
-  <img width="100" alt="Terraform" src="https://img.shields.io/badge/Terraform-623CE4?style=flat-square&logo=terraform&logoColor=white" />
-  <img width="76" alt="Vercel" src="https://img.shields.io/badge/Vercel-101010?style=flat-square&logo=vercel&logoColor=white" />
-</p>
-
-<p>
-  <strong>테스트 · 협업 · 분석</strong><br>
-  <img width="80" alt="Playwright" src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" />
-  <img width="71" alt="Vitest" src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" />
-  <img width="76" alt="pytest" src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" />
-  <img width="52" alt="Git" src="https://img.shields.io/badge/Git-C3391D?style=flat-square&logo=git&logoColor=white" />
-  <img width="73" alt="Figma" src="https://img.shields.io/badge/Figma-26242C?style=flat-square&logo=figma&logoColor=white" />
-  <img width="78" alt="Amplitude" src="https://img.shields.io/badge/Amplitude-185BC6?style=flat-square" />
-</p>
+<table>
+<tr>
+  <td width="64"><strong>웹</strong></td>
+  <td width="642">
+    <img align="middle" width="85" alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=20232A" />
+    <img align="middle" width="49" alt="Vite" src="https://img.shields.io/badge/Vite-6244BD?style=flat-square&logo=vite&logoColor=white" />
+    <img align="middle" width="117" alt="TanStack Query" src="https://img.shields.io/badge/TanStack_Query-BA2341?style=flat-square&logo=reactquery&logoColor=white" />
+    <img align="middle" width="99" alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-087C99?style=flat-square&logo=tailwindcss&logoColor=white" />
+    <img align="middle" width="55" alt="Emotion" src="https://img.shields.io/badge/Emotion-A53884?style=flat-square" />
+    <img align="middle" width="85" alt="Storybook" src="https://img.shields.io/badge/Storybook-CF2061?style=flat-square&logo=storybook&logoColor=white" />
+  </td>
+</tr>
+<tr>
+  <td width="64"><strong>모바일</strong></td>
+  <td width="642">
+    <img align="middle" width="59" alt="Riverpod" src="https://img.shields.io/badge/Riverpod-1267A5?style=flat-square" />
+    <img align="middle" width="39" alt="BLoC" src="https://img.shields.io/badge/BLoC-23466E?style=flat-square" />
+    <img align="middle" width="97" alt="React Native" src="https://img.shields.io/badge/React_Native-202D3D?style=flat-square&logo=react&logoColor=61DAFB" />
+    <img align="middle" width="55" alt="Expo" src="https://img.shields.io/badge/Expo-15233D?style=flat-square&logo=expo&logoColor=white" />
+    <img align="middle" width="59" alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7340D4?style=flat-square&logo=kotlin&logoColor=white" />
+    <img align="middle" width="125" alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack_Compose-184A43?style=flat-square&logo=jetpackcompose&logoColor=79E3B3" />
+  </td>
+</tr>
+<tr>
+  <td width="64"><strong>데스크톱</strong></td>
+  <td width="642">
+    <img align="middle" width="73" alt="Electron" src="https://img.shields.io/badge/Electron-29374B?style=flat-square&logo=electron&logoColor=9FEAF9" />
+    <img align="middle" width="57" alt="Tauri" src="https://img.shields.io/badge/Tauri-193749?style=flat-square&logo=tauri&logoColor=48C8DB" />
+    <img align="middle" width="53" alt="Rust" src="https://img.shields.io/badge/Rust-27272A?style=flat-square&logo=rust&logoColor=white" />
+    <img align="middle" width="173" alt="Chrome DevTools Protocol" src="https://img.shields.io/badge/Chrome_DevTools_Protocol-1967C4?style=flat-square&logo=googlechrome&logoColor=white" />
+  </td>
+</tr>
+<tr>
+  <td width="64"><strong>서버</strong></td>
+  <td width="642">
+    <img align="middle" width="51" alt="DRF" src="https://img.shields.io/badge/DRF-92232B?style=flat-square&logo=django&logoColor=white" />
+    <img align="middle" width="65" alt="Flyway" src="https://img.shields.io/badge/Flyway-C32424?style=flat-square&logo=flyway&logoColor=white" />
+  </td>
+</tr>
+<tr>
+  <td width="64"><strong>데이터</strong></td>
+  <td width="642">
+    <img align="middle" width="65" alt="SQLite" src="https://img.shields.io/badge/SQLite-074E79?style=flat-square&logo=sqlite&logoColor=white" />
+    <img align="middle" width="75" alt="Firebase" src="https://img.shields.io/badge/Firebase-A43809?style=flat-square&logo=firebase&logoColor=FFCF46" />
+  </td>
+</tr>
+<tr>
+  <td width="64"><strong>배포</strong></td>
+  <td width="642">
+    <img align="middle" width="109" alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-1763C7?style=flat-square&logo=githubactions&logoColor=white" />
+    <img align="middle" width="69" alt="Jenkins" src="https://img.shields.io/badge/Jenkins-AF3433?style=flat-square&logo=jenkins&logoColor=white" />
+    <img align="middle" width="83" alt="Terraform" src="https://img.shields.io/badge/Terraform-623CE4?style=flat-square&logo=terraform&logoColor=white" />
+    <img align="middle" width="63" alt="Vercel" src="https://img.shields.io/badge/Vercel-101010?style=flat-square&logo=vercel&logoColor=white" />
+  </td>
+</tr>
+<tr>
+  <td width="64"><strong>테스트</strong></td>
+  <td width="642">
+    <img align="middle" width="67" alt="Playwright" src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" />
+    <img align="middle" width="59" alt="Vitest" src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" />
+    <img align="middle" width="63" alt="pytest" src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" />
+  </td>
+</tr>
+<tr>
+  <td width="64"><strong>협업·분석</strong></td>
+  <td width="642">
+    <img align="middle" width="43" alt="Git" src="https://img.shields.io/badge/Git-C3391D?style=flat-square&logo=git&logoColor=white" />
+    <img align="middle" width="61" alt="Figma" src="https://img.shields.io/badge/Figma-26242C?style=flat-square&logo=figma&logoColor=white" />
+    <img align="middle" width="65" alt="Amplitude" src="https://img.shields.io/badge/Amplitude-185BC6?style=flat-square" />
+  </td>
+</tr>
+</table>
 
 ## 학력
 
