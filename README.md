@@ -152,7 +152,8 @@
 
 ## 학력
 
-**서울과학기술대학교** 산업공학과 ITM전공 · 2020.03 입학, 2027.02 졸업 예정<br>**Northumbria University** · Information Technology Management 복수학위 과정
+- **서울과학기술대학교** · 산업공학과 ITM전공 · 2020.03 입학, 2027.02 졸업 예정
+- **Northumbria University** · Information Technology Management 복수학위 과정
 
 ## 활동
 
