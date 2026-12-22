@@ -9,14 +9,17 @@
 
 **프리랜서 개발자**　`2025.08–현재`
 
+- **학원 운영 SaaS** · 학생·학부모 앱, 관리자 웹, 서버 API 개발
+  - 과제·시험 결과 공개 API와 앱 연동 · 자녀별 성적·해설 조회 분리
+  - 학생 검색과 과제 초안 작성을 돕는 관리자용 AI 도우미 제안·개발
+  - 교육 앱 간 커뮤니티 계정 연동 설계 · 공통 웹뷰에서 게시글 작성·복원 검증
+  - AWS 스테이징 CI/CD 개선 · 배포 경로 통합 및 실패 후 수동 복구 없는 재배포 지원
 - **수업 운영 시스템** · 출결 관리 웹과 서버 API 개발
   - 출석 QR 연속 스캔 구현 · 현장 테스트 후 결과 표시 시간 단축
 - **투자 교육 플랫폼** · Flutter 앱, 웹, Django API
   - 강의 탐색 기능 개발 · 다른 브라우저에서 이메일 인증 시 가입 중단 문제 해결
 - **의류 쇼핑몰** · 운영자·구매자용 웹 개발
   - 상품·주문·배송 관리 화면 구현 · 교환·반품 신청 단계 표시 개선
-- **학원 운영 SaaS** · AWS 인프라와 CI/CD 개선
-  - 스테이징 배포 경로 통합 · 실패 후 수동 복구 없이 재배포 지원
 
 **개발 인턴**　`2026.07–08` · 프리랜서와 병행
 
@@ -31,7 +34,7 @@
 
 <table>
 <tr>
-  <td width="64"><strong>웹&nbsp;·&nbsp;앱</strong></td>
+  <td width="112" nowrap><strong>웹&nbsp;·&nbsp;앱</strong></td>
   <td width="642">
     <img align="middle" width="113" alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
     <img align="middle" width="77" alt="React" src="https://img.shields.io/badge/React-202D3D?style=flat-square&logo=react&logoColor=61DAFB" />
@@ -40,7 +43,7 @@
   </td>
 </tr>
 <tr>
-  <td width="64"><strong>서버</strong></td>
+  <td width="112" nowrap><strong>서버</strong></td>
   <td width="642">
     <img align="middle" width="69" alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
     <img align="middle" width="121" alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-39752A?style=flat-square&logo=springboot&logoColor=white" />
@@ -49,14 +52,14 @@
   </td>
 </tr>
 <tr>
-  <td width="64"><strong>데이터</strong></td>
+  <td width="112" nowrap><strong>데이터</strong></td>
   <td width="642">
     <img align="middle" width="118" alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-355F88?style=flat-square&logo=postgresql&logoColor=white" />
     <img align="middle" width="105" alt="Supabase" src="https://img.shields.io/badge/Supabase-14563F?style=flat-square&logo=supabase&logoColor=62F3AB" />
   </td>
 </tr>
 <tr>
-  <td width="64"><strong>배포</strong></td>
+  <td width="112" nowrap><strong>배포</strong></td>
   <td width="642">
     <img align="middle" width="46" alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" />
     <img align="middle" width="87" alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
@@ -68,7 +71,7 @@
 
 <table>
 <tr>
-  <td width="64"><strong>웹</strong></td>
+  <td width="112" nowrap><strong>웹</strong></td>
   <td width="642">
     <img align="middle" width="85" alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=20232A" />
     <img align="middle" width="49" alt="Vite" src="https://img.shields.io/badge/Vite-6244BD?style=flat-square&logo=vite&logoColor=white" />
@@ -79,7 +82,7 @@
   </td>
 </tr>
 <tr>
-  <td width="64"><strong>모바일</strong></td>
+  <td width="112" nowrap><strong>모바일</strong></td>
   <td width="642">
     <img align="middle" width="59" alt="Riverpod" src="https://img.shields.io/badge/Riverpod-1267A5?style=flat-square" />
     <img align="middle" width="39" alt="BLoC" src="https://img.shields.io/badge/BLoC-23466E?style=flat-square" />
@@ -90,7 +93,7 @@
   </td>
 </tr>
 <tr>
-  <td width="64"><strong>데스크톱</strong></td>
+  <td width="112" nowrap><strong>데스크톱</strong></td>
   <td width="642">
     <img align="middle" width="73" alt="Electron" src="https://img.shields.io/badge/Electron-29374B?style=flat-square&logo=electron&logoColor=9FEAF9" />
     <img align="middle" width="57" alt="Tauri" src="https://img.shields.io/badge/Tauri-193749?style=flat-square&logo=tauri&logoColor=48C8DB" />
@@ -99,21 +102,21 @@
   </td>
 </tr>
 <tr>
-  <td width="64"><strong>서버</strong></td>
+  <td width="112" nowrap><strong>서버</strong></td>
   <td width="642">
     <img align="middle" width="51" alt="DRF" src="https://img.shields.io/badge/DRF-92232B?style=flat-square&logo=django&logoColor=white" />
     <img align="middle" width="65" alt="Flyway" src="https://img.shields.io/badge/Flyway-C32424?style=flat-square&logo=flyway&logoColor=white" />
   </td>
 </tr>
 <tr>
-  <td width="64"><strong>데이터</strong></td>
+  <td width="112" nowrap><strong>데이터</strong></td>
   <td width="642">
     <img align="middle" width="65" alt="SQLite" src="https://img.shields.io/badge/SQLite-074E79?style=flat-square&logo=sqlite&logoColor=white" />
     <img align="middle" width="75" alt="Firebase" src="https://img.shields.io/badge/Firebase-A43809?style=flat-square&logo=firebase&logoColor=FFCF46" />
   </td>
 </tr>
 <tr>
-  <td width="64"><strong>배포</strong></td>
+  <td width="112" nowrap><strong>배포</strong></td>
   <td width="642">
     <img align="middle" width="109" alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-1763C7?style=flat-square&logo=githubactions&logoColor=white" />
     <img align="middle" width="69" alt="Jenkins" src="https://img.shields.io/badge/Jenkins-AF3433?style=flat-square&logo=jenkins&logoColor=white" />
@@ -122,7 +125,7 @@
   </td>
 </tr>
 <tr>
-  <td width="64"><strong>테스트</strong></td>
+  <td width="112" nowrap><strong>테스트</strong></td>
   <td width="642">
     <img align="middle" width="67" alt="Playwright" src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" />
     <img align="middle" width="59" alt="Vitest" src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" />
@@ -130,7 +133,7 @@
   </td>
 </tr>
 <tr>
-  <td width="64"><strong>협업·분석</strong></td>
+  <td width="112" nowrap><strong>협업·분석</strong></td>
   <td width="642">
     <img align="middle" width="43" alt="Git" src="https://img.shields.io/badge/Git-C3391D?style=flat-square&logo=git&logoColor=white" />
     <img align="middle" width="61" alt="Figma" src="https://img.shields.io/badge/Figma-26242C?style=flat-square&logo=figma&logoColor=white" />
