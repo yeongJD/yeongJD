@@ -1,112 +1,64 @@
-# Dongyeong Jeong (정동영)
+# 정동영 · Dongyeong Jeong
 
-<a href="https://www.linkedin.com/in/yeongj/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+**Software Engineer** · [LinkedIn](https://www.linkedin.com/in/yeongj/) · [공개 코드](#공개-코드) · [연구 발표](#연구-발표)
 
-> **Full-Stack Product Engineer with a frontend focus**
+제가 만든 기능으로 누군가 매일 하던 일을 더 빨리 끝낼 때 보람을 느낍니다.
+교육 서비스를 개발하며 수업 현장에서 직접 출결을 처리하고, 조교들이 답안 검수를 어떻게 나누는지 물어보며 제품을 개선했습니다.
 
-I build web and mobile products with React, TypeScript, and Flutter, and extend into Django and Spring Boot when a product problem crosses API, data, admin, or release boundaries.
+웹과 앱은 **React, TypeScript, Flutter**로 개발합니다. **Django, Spring Boot**로 API를 구현하고 배포 후 동작까지 확인해 왔습니다.
 
-## Experience
+## 실무 경험
 
-### EduU Learning · Software Engineer
+**에듀유러닝** · 프리랜서 개발자 `2025.08–현재` · 개발 인턴 병행 `2026.07–08`
 
-- **Contract / Freelance Developer** · `2025–2026` · Approximately 8–9 months in total
-- **Software Engineer Intern** · `2026.07–2026.08`
+고객사의 서비스를 유지보수하고 ACARO 신규 개발에 참여했습니다. 코드 분석과 구현에는 AI를 활용하고, 실제 사용자가 거칠 순서대로 기능을 확인했습니다. 회사 프로젝트의 소스 코드는 비공개입니다.
 
-Started as a freelance developer, then joined on-site as an intern; the roles overlapped in `2026.07–2026.08`. During the internship, worked on **CoTeacher, OU, and SYM**; across both engagements, work covered web, mobile, admin, APIs, QA, and releases—including OU payment recovery and operator tooling.
+### 이지언어 · 수업 관리 서비스
 
-Company source code is non-public; the links below point to live services.
+- **바코드 출결** — 학생이 교실에 들어가기 전에 출석 처리 결과를 확인할 수 있도록 연속 스캔 대기열을 보완하고 명단에서 변경된 부분만 갱신했습니다. 1차와 2차 개선 후 실제 API에 연결해 각각 100건씩 측정했습니다. 입력부터 결과 표시까지 걸린 시간의 중앙값은 **1.710초에서 1.031초**로 줄었습니다.
+- **OMR 공동 검수** — 검수를 시작한 사람만 마칠 수 있던 절차를 바꿔 조교들이 검수 도중에도 작업을 넘겨받을 수 있게 했습니다. 수정이 겹치면 내 입력을 잃지 않고 최신 저장본과 비교해 덮어쓸지 선택할 수 있습니다.
 
-## Product Work at EduU Learning
+### CoTeacher · 투자 교육 플랫폼
 
-### CoTeacher · Financial education platform · [Live service](https://web.coteacher.net)
+- **강의 탐색** — 필터를 바꿀 때마다 화면 전환이 늦어져, 이미 조회한 조건은 바로 보여 주고 새 데이터를 기다릴 때는 목록에만 로딩 상태를 표시했습니다. 강의별로 반복되던 조회를 개선해 **DB 쿼리를 202회에서 2회**로 줄였습니다(2026.07, 로컬 SQLite, 합성 강의 100개).
+- **이메일 인증** — 휴대폰에서 인증 메일을 여는 경우를 고려해 가입을 시작한 화면으로 돌아와 절차를 이어가도록 바꿨습니다. 다른 Chrome 프로필에서 인증한 뒤 원래 화면에서 가입을 마칠 수 있는지 직접 확인했습니다.
 
-`Next.js` · `React` · `TypeScript` · `Django` · `PostgreSQL`
+### ACARO · 학원 운영 SaaS
 
-- **Product delivery:** Implemented and verified content, payment, review-queue, and error-state flows across web, mobile, admin, and APIs.
-- **Performance & validation:** On a 100-course synthetic fixture, reduced catalog query count from **202 to 2** and added regression coverage; verified Django 5.2 LTS compatibility by running the existing **8,210-test backend suite**.
+- **학생·학부모 앱** — 로그인 방식이 다른 앱에서 같은 커뮤니티를 쓸 수 있도록 공통 웹뷰를 설계했습니다. 개발 앱에서 글을 쓰다 다른 앱에 다녀와도 작성 내용과 첨부 사진 순서가 유지되는지 확인했습니다.
+- **학생 창업유망팀 300+ 성장트랙** — 에듀유러닝 팀 개발자로 참여했습니다(2026.06–10). 팀은 학생창업 페스티벌에서 **장려상**을 받았습니다.
 
-### SYM · 이지언어 · Education operations platform · [Live service](https://xn--oh5bh54khzd.com)
+## 공개 코드
 
-`React` · `TypeScript` · `Spring Boot` · `PostgreSQL` · `Expo`
+### Filient · macOS 파일 자동 정리 앱
 
-- **Reliability:** Kept domain writes and outbox registration in one transaction, then moved notification delivery to a retryable worker.
-- **Code review:** Identified preview/commit snapshot drift, inconsistent season-to-student lock ordering, and a missing history-endpoint authorization guard; re-reviewed the fixes before approval.
+SW마에스트로 16기 팀 프로젝트에서 규칙 편집과 실행 화면을 맡았습니다. 처음 쓰는 사람이 파일 정리 결과를 바로 확인할 수 있도록, 기본 규칙으로 스크린샷을 정리해 본 뒤 자동 실행을 예약하는 과정을 안내했습니다.
 
-## Program & Hackathon Projects
+[앱 저장소](https://github.com/BlueGreenSWM/Filient_MVP_2) · [첫 실행과 예약 안내 구현](https://github.com/BlueGreenSWM/Filient_MVP_2/commit/b677f794fe9d350fc7cc75d68fc0fa45d97f9ba4) · [권한 설정과 안내 순서 조정](https://github.com/BlueGreenSWM/Filient_MVP_2/commit/8f07f3f1c01a8e78a415222f0b96357be98f37e4)
 
-- **Filient** · SW Maestro 16th Cohort · macOS file automation<br>
-  Built Flutter rule, history, and rollback flows; added macOS integration, localization, and product guides.<br>
-  [Product website](https://filient.ai) · [App repository](https://github.com/BlueGreenSWM/Filient_MVP_2) · [Web repository](https://github.com/BlueGreenSWM/Filient_Homepage)
-- **Bridge** · 2026 GDGoC quadS Hackathon, General Track · Parent–child digital usage management<br>
-  Built role-specific flows across two Flutter apps and aligned time, mission, and notification contracts with Spring APIs.<br>
-  [Parent app](https://github.com/2026-quadS-Bridge-Project/Quad-S-Team12-App-Parent) · [Child app](https://github.com/2026-quadS-Bridge-Project/Quad-S-Team12-App-Child) · [Backend repository](https://github.com/2026-quadS-Bridge-Project/2026-Bridge-quadS)
+### Bridge · 부모와 자녀가 함께 쓰는 디지털 사용 시간 관리 앱
 
-## Selected technologies
+GDGoC 연합 해커톤에서 부모용과 자녀용 Flutter 앱을 개발했습니다. 부모가 정한 시간과 자녀가 미션으로 받은 보상 시간을 두 앱에서 일관되게 표시하도록 Spring API와 연결했습니다.
 
-**Frontend & mobile**
+[부모 앱](https://github.com/2026-quadS-Bridge-Project/Quad-S-Team12-App-Parent) · [자녀 앱](https://github.com/2026-quadS-Bridge-Project/Quad-S-Team12-App-Child) · [서버](https://github.com/2026-quadS-Bridge-Project/2026-Bridge-quadS)
 
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=111827" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
-</p>
+### GDG on Campus in SeoulTech · 커뮤니티 홈페이지
 
-**Backend & data**
+Google 로그인 결과를 React 앱의 사용자 상태에 연결하고, 회원이 프로필을 수정하거나 기수별 멤버를 조회할 수 있도록 화면과 API를 연동했습니다.
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-</p>
+[웹 저장소](https://github.com/yeongJD/GDG_Homepage_Team2) · [로그인·프로필 연동 PR](https://github.com/yeongJD/GDG_Homepage_Team2/pull/6)
 
-**Delivery & quality**
+## 연구 발표
 
-<p>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" />
-  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
-  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest" />
-</p>
+**PersonaWalk** · 페르소나 기반 웹 사용성 평가 시스템
 
-## Education
+AI가 웹사이트를 평가할 때 어떤 화면을 보고 어떤 행동을 했는지 단계별로 추적하는 도구를 개발했습니다. [한국IT서비스학회 2026 추계학술대회](https://www.itservice.or.kr/conference02_view03.html?code=205&page=1)에서 설계와 구현 과정을 발표했습니다.
 
-- [**SeoulTech ITM**](https://itm.seoultech.ac.kr/en/about/intro) · `2020.03–2027.02 (Expected)` · Dual degree with **Northumbria University**
+## 학력 및 활동
 
-## Programs & Activities
-
-### Programs
-
-- **SW Maestro · 16th Cohort** · `2025.04–2025.12` · Completed
-- [**Promising Student Startup Team 300+ (U300+)**](https://u300.kr/about/u300) · Growth Track · `2026–Present`
-
-### Teaching
-
-- **Coding Education Assistant Instructor** · Samsung Dream Scholarship Foundation-linked program · `2026.05–Present`<br>
-  Supported coding education for middle and high school students.
-- **AI Startup Education PBL Instructor** · AI School Up, AND Center · `2026.06–2026.08`<br>
-  Led project-based AI entrepreneurship education.
-
-### Community & Leadership
-
-- **App Core & Operations** · GDG on Campus in SeoulTech · `2025.09–2026.06`
-- **President** · ITM Coding Education Volunteer Club · `2024.03–2024.12`
-
-## How I work
-
-- Own product problems end to end—from user flow and API contract to operator workflow and release verification.
-- Match verification to risk through focused tests, type checks, builds, reviewable diffs, and post-deployment checks.
-
-## AI-assisted development
-
-My AI product work includes **PersonaWalk v2**, a local-first usability automation prototype built with Rust, Tauri, React, and Chromium CDP. I implemented its observation → decision → action → safety → artifact → report pipeline.
-
-I use AI to accelerate repository exploration, implementation drafts, and review. I remain responsible for validating the source of truth, the resulting diff, and the real user outcome.
-
-`inspect` → `isolate` → `implement` → `test / type-check / build` → `review` → `verify`
-
-<a href="https://tokscale.ai/u/yeongJD"><img alt="Tokscale Stats for @yeongJD" src="https://tokscale.ai/api/embed/yeongJD/svg?template=graph&color=green&rank=percent&tokens=compact&cost=compact" /></a>
+- **서울과학기술대학교** 산업공학과 ITM전공 · Northumbria University 복수학위 과정 · 2027.02 졸업 예정
+- **SW마에스트로** 16기 수료 · 2025.06–11
+- **AI스쿨업** AI 창업 프로젝트 교육 강사 · 2026.04–09
+- **삼성꿈장학재단 연계 코딩 교육** 보조강사 · 2026.04부터 Python 기초 개별 지도
+- **GDG on Campus in SeoulTech** App 코어 멤버 및 운영진 · 2025.09–2026.06
+- **코알라** ITM전공 코딩 교육 동아리 회장 · 2024.03–12
