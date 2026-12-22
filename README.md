@@ -44,33 +44,33 @@
 <tr>
   <td width="112" nowrap><strong>웹&nbsp;·&nbsp;앱</strong></td>
   <td width="642">
-    <img align="middle" width="113" alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-    <img align="middle" width="77" alt="React" src="https://img.shields.io/badge/React-202D3D?style=flat-square&logo=react&logoColor=61DAFB" />
-    <img align="middle" width="87" alt="Next.js" src="https://img.shields.io/badge/Next.js-121820?style=flat-square&logo=nextdotjs&logoColor=white" />
-    <img align="middle" width="131" alt="Flutter / Dart" src="https://img.shields.io/badge/Flutter_%2F_Dart-02569B?style=flat-square&logo=flutter&logoColor=white" />
+    <img align="middle" width="87" alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+    <img align="middle" width="59" alt="React" src="https://img.shields.io/badge/React-202D3D?style=flat-square&logo=react&logoColor=61DAFB" />
+    <img align="middle" width="67" alt="Next.js" src="https://img.shields.io/badge/Next.js-121820?style=flat-square&logo=nextdotjs&logoColor=white" />
+    <img align="middle" width="101" alt="Flutter / Dart" src="https://img.shields.io/badge/Flutter_%2F_Dart-02569B?style=flat-square&logo=flutter&logoColor=white" />
   </td>
 </tr>
 <tr>
   <td width="112" nowrap><strong>서버</strong></td>
   <td width="642">
-    <img align="middle" width="69" alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-    <img align="middle" width="121" alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-39752A?style=flat-square&logo=springboot&logoColor=white" />
-    <img align="middle" width="87" alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-    <img align="middle" width="87" alt="Django" src="https://img.shields.io/badge/Django-0C6045?style=flat-square&logo=django&logoColor=white" />
+    <img align="middle" width="53" alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+    <img align="middle" width="93" alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-39752A?style=flat-square&logo=springboot&logoColor=white" />
+    <img align="middle" width="67" alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+    <img align="middle" width="67" alt="Django" src="https://img.shields.io/badge/Django-0C6045?style=flat-square&logo=django&logoColor=white" />
   </td>
 </tr>
 <tr>
   <td width="112" nowrap><strong>데이터</strong></td>
   <td width="642">
-    <img align="middle" width="118" alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-355F88?style=flat-square&logo=postgresql&logoColor=white" />
-    <img align="middle" width="105" alt="Supabase" src="https://img.shields.io/badge/Supabase-14563F?style=flat-square&logo=supabase&logoColor=62F3AB" />
+    <img align="middle" width="91" alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-355F88?style=flat-square&logo=postgresql&logoColor=white" />
+    <img align="middle" width="81" alt="Supabase" src="https://img.shields.io/badge/Supabase-14563F?style=flat-square&logo=supabase&logoColor=62F3AB" />
   </td>
 </tr>
 <tr>
   <td width="112" nowrap><strong>배포</strong></td>
   <td width="642">
-    <img align="middle" width="46" alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" />
-    <img align="middle" width="87" alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+    <img align="middle" width="35" alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" />
+    <img align="middle" width="67" alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
   </td>
 </tr>
 </table>
