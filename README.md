@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>웹과 앱을 개발하는 정동영입니다.</strong>　<a href="https://www.linkedin.com/in/yeongj/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" /></a><br>
-  서비스 운영자가 매일 반복하는 일을 줄이는 데 관심이 있습니다.
+  사용자와 운영자, 개발자가 반복하는 일을 줄이는 데 관심이 있습니다.
 </p>
 
 ## 경력 · 에듀유러닝
