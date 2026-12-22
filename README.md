@@ -1,83 +1,70 @@
 <img src="./profile.svg" width="100%" alt="Dongyeong Jeong · Software Engineer" />
 
 <p align="center">
-  <strong>안녕하세요, 정동영입니다.</strong><br>
-  매일 반복하는 일을 줄여 주는 웹과 앱을 만듭니다.
+  <strong>웹과 앱을 개발하는 정동영입니다.</strong>　<a href="https://www.linkedin.com/in/yeongj/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" /></a><br>
+  서비스 운영자가 매일 반복하는 일을 줄이는 데 관심이 있습니다.
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/yeongj/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" /></a>
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img alt="React" src="https://img.shields.io/badge/React-202D3D?style=flat-square&logo=react&logoColor=61DAFB" />
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-121820?style=flat-square&logo=nextdotjs&logoColor=white" />
-  <img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
-  <img alt="Django" src="https://img.shields.io/badge/Django-0C6045?style=flat-square&logo=django&logoColor=white" />
-  <img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-39752A?style=flat-square&logo=springboot&logoColor=white" />
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-355F88?style=flat-square&logo=postgresql&logoColor=white" />
-</p>
-
-## 프로젝트와 연구
+## 기술 스택
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-### Filient
-
-**macOS 파일 정리 앱**
-
-파일 정리 규칙을 편집하고 처음 실행해 보는 화면을 만들었습니다.
-
-[저장소](https://github.com/BlueGreenSWM/Filient_MVP_2) · [구현 코드 ↗](https://github.com/BlueGreenSWM/Filient_MVP_2/commit/b677f794fe9d350fc7cc75d68fc0fa45d97f9ba4)
-
-</td>
-<td width="50%" valign="top">
-
-### PersonaWalk
-
-**웹 사용성 평가 도구**
-
-AI가 어떤 화면을 보고 내린 평가인지 추적하는 도구를 개발했습니다.
-
-[학회 발표 목록 ↗](https://www.itservice.or.kr/conference02_view03.html?code=205&page=1)
-
-</td>
+  <td><strong>웹&nbsp;·&nbsp;앱</strong></td>
+  <td>
+    <img align="middle" alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+    <img align="middle" alt="React" src="https://img.shields.io/badge/React-202D3D?style=flat-square&logo=react&logoColor=61DAFB" />
+    <img align="middle" alt="Next.js" src="https://img.shields.io/badge/Next.js-121820?style=flat-square&logo=nextdotjs&logoColor=white" />
+    <img align="middle" alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
+  </td>
+</tr>
+<tr>
+  <td><strong>서버&nbsp;·&nbsp;데이터</strong></td>
+  <td>
+    <img align="middle" alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+    <img align="middle" alt="Django" src="https://img.shields.io/badge/Django-0C6045?style=flat-square&logo=django&logoColor=white" />
+    <img align="middle" alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+    <img align="middle" alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-39752A?style=flat-square&logo=springboot&logoColor=white" />
+    <img align="middle" alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-355F88?style=flat-square&logo=postgresql&logoColor=white" />
+  </td>
+</tr>
+<tr>
+  <td><strong>배포&nbsp;·&nbsp;테스트</strong></td>
+  <td>
+    <img align="middle" alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" />
+    <img align="middle" alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+    <img align="middle" alt="Playwright" src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" />
+    <img align="middle" alt="Vitest" src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" />
+    <img align="middle" alt="pytest" src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" />
+  </td>
 </tr>
 </table>
 
-## 실무 경험
+## 경력 · 에듀유러닝
 
-**에듀유러닝** · 프리랜서 개발자 `2025.08–현재` · 개발 인턴 병행 `2026.07–08`
+**프리랜서 개발자**　`2025.08–현재`<br>교육·커머스 서비스의 웹과 앱, 관리자 도구, API를 개발합니다. 이지언어의 수업 관리, CoTeacher의 강의 탐색과 회원가입, OU의 상품·주문 관리를 맡았습니다.
 
-교육 서비스의 웹·앱과 API를 개발했습니다. 아래 세 프로젝트의 코드는 비공개입니다.
+**개발 인턴**　`2026.07–08` · 프리랜서와 병행<br>기존 고객사 서비스를 유지보수하며 학원 운영 서비스 ACARO의 학생·학부모 앱과 관리자 웹 개발에 참여했습니다.
 
-- **이지언어** · 수업 현장에서 직접 출결을 맡아 본 뒤 바코드 연속 입력과 명단 갱신을 개선했습니다. 두 차례에 걸쳐 100건씩 측정한 결과, 입력부터 결과 표시까지 걸린 시간의 중앙값이 **1.710초에서 1.031초**로 줄었습니다.
-- **CoTeacher** · 강의 필터를 바꿀 때 이미 조회한 목록은 즉시 표시하고, 새로 불러올 때는 목록에만 로딩 상태를 표시했습니다. 로컬 테스트에서 강의 100개를 불러오는 DB 쿼리를 **202회에서 2회**로 줄였습니다.
-- **ACARO** · 로그인 방식이 다른 학생·학부모 앱에서 함께 쓰는 커뮤니티 웹뷰를 설계했습니다. 개발 앱에서 글을 쓰다 다른 앱에 다녀와도 작성한 글과 첨부 사진의 순서가 유지되는지 확인했습니다.
+## 학력
 
-<details>
-<summary>측정 조건과 검증 과정</summary>
+**서울과학기술대학교** 산업공학과 ITM전공 · 2020.03 입학, 2027.02 졸업 예정<br>**Northumbria University** · Information Technology Management 복수학위 과정
 
-- **이지언어** · 로컬 관리자 웹에서 실제 API의 테스트용 수업에 연결해 1차와 2차 개선 후 각각 100건씩 측정했습니다. 바코드 입력부터 화면에 처리 결과가 표시될 때까지의 시간입니다.
-- **CoTeacher** · 2026년 7월, 로컬 SQLite에 합성 강의 100개를 넣고 같은 목록을 불러오는 데 필요한 쿼리 수를 비교했습니다.
-- **개발과 검증** · 코드 분석과 구현에 AI를 활용합니다. CoTeacher에서는 휴대폰으로 인증 메일을 여는 상황을 고려해, 다른 Chrome 프로필에서 인증한 뒤 원래 화면으로 돌아와 가입을 마칠 수 있는지 직접 확인했습니다.
+## 활동과 수상
 
-</details>
+| 기간 | 활동과 역할 |
+| :--- | :--- |
+| 2026.11 | **한국IT서비스학회 추계학술대회** · AI 기반 웹 사용성 평가 도구 [PersonaWalk 발표 ↗](https://www.itservice.or.kr/conference02_view03.html?code=205&page=1) |
+| 2026.06–10 | **학생 창업유망팀 300+** · 에듀유러닝 팀 개발자 · 학생창업 페스티벌 **장려상** |
+| 2026.04–09 | **AI스쿨업** · 고등학생 대상 AI 창업 프로젝트 강사 |
+| 2026.04부터 | **삼성꿈장학재단 연계 코딩 교육** · Python 보조강사 |
+| 2025.09–2026.06 | **GDG on Campus in SeoulTech** · App 코어 멤버 및 운영진 |
+| 2025.06–11 | **SW마에스트로 16기 수료** · macOS 파일 정리 앱 [Filient](https://github.com/BlueGreenSWM/Filient_MVP_2) 개발 |
+| 2024.03–12 | **코알라** · ITM 코딩 교육 동아리 회장 |
 
-## 학력과 활동
+## AI 활용
 
-**서울과학기술대학교** 산업공학과 ITM전공 · Northumbria University 복수학위 과정 · 2027.02 졸업 예정
+요구사항과 제약을 먼저 정리하고 AI와 구현 방향을 논의합니다. 코드 작성과 리뷰에 AI를 활용하고, 주요 기능과 예외 상황은 직접 테스트합니다.
 
-- **한국IT서비스학회 추계학술대회** · PersonaWalk 설계 및 구현 발표 · 2026.11
-- **학생 창업유망팀 300+** · 에듀유러닝 팀 개발자 · 학생창업 페스티벌 **장려상** · 2026.06–10
-- **SW마에스트로 16기 수료** · Filient 팀 프로젝트 · 2025.06–11
-
-<details>
-<summary>교육과 커뮤니티 활동</summary>
-
-- **AI스쿨업** · AI 창업 프로젝트 교육 강사 · 2026.04–09
-- **삼성꿈장학재단 연계 코딩 교육** · 보조강사로 Python 기초 개별 지도 · 2026.04부터
-- **GDG on Campus in SeoulTech** · App 코어 멤버 및 운영진 · 2025.09–2026.06
-- **코알라** · ITM전공 코딩 교육 동아리 회장 · 2024.03–12
-
-</details>
+<p align="center">
+  <a href="https://tokscale.ai/u/yeongJD"><img alt="정동영의 Tokscale 사용 기록" src="https://tokscale.ai/api/embed/yeongJD/svg?template=graph&color=green&rank=percent&tokens=compact&cost=compact" /></a>
+</p>
