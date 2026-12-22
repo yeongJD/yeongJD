@@ -11,39 +11,26 @@
 
 **개발 인턴**　`2026.07–08` · 프리랜서와 병행<br>기존 고객사 서비스를 유지보수하며 학원 운영 서비스 ACARO의 학생·학부모 앱과 관리자 웹 개발에 참여했습니다.
 
-## 기술 스택
+## 기술 사용 경험
 
-<table>
-<tr>
-  <td><strong>웹&nbsp;·&nbsp;앱</strong></td>
-  <td>
-    <img align="middle" alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-    <img align="middle" alt="React" src="https://img.shields.io/badge/React-202D3D?style=flat-square&logo=react&logoColor=61DAFB" />
-    <img align="middle" alt="Next.js" src="https://img.shields.io/badge/Next.js-121820?style=flat-square&logo=nextdotjs&logoColor=white" />
-    <img align="middle" alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
-  </td>
-</tr>
-<tr>
-  <td><strong>서버&nbsp;·&nbsp;데이터</strong></td>
-  <td>
-    <img align="middle" alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-    <img align="middle" alt="Django" src="https://img.shields.io/badge/Django-0C6045?style=flat-square&logo=django&logoColor=white" />
-    <img align="middle" alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-    <img align="middle" alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-39752A?style=flat-square&logo=springboot&logoColor=white" />
-    <img align="middle" alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-355F88?style=flat-square&logo=postgresql&logoColor=white" />
-  </td>
-</tr>
-<tr>
-  <td><strong>배포&nbsp;·&nbsp;테스트</strong></td>
-  <td>
-    <img align="middle" alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" />
-    <img align="middle" alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-    <img align="middle" alt="Playwright" src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" />
-    <img align="middle" alt="Vitest" src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" />
-    <img align="middle" alt="pytest" src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" />
-  </td>
-</tr>
-</table>
+<p>
+  <strong>자주 사용하는 기술</strong><br>
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img alt="React" src="https://img.shields.io/badge/React-202D3D?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-121820?style=flat-square&logo=nextdotjs&logoColor=white" />
+  <img alt="Flutter / Dart" src="https://img.shields.io/badge/Flutter_%2F_Dart-02569B?style=flat-square&logo=flutter&logoColor=white" />
+</p>
+
+| 분야 | 프로젝트에서 사용해 본 기술과 도구 |
+| :--- | :--- |
+| 웹 | JavaScript · Vite · TanStack Query · Tailwind CSS · Emotion · Storybook |
+| 모바일 | Riverpod · BLoC · React Native · Expo · Kotlin · Jetpack Compose |
+| 데스크톱 | Electron · Tauri · Rust · Chrome DevTools Protocol |
+| 서버 | Python · Django · DRF · Java · Spring Boot · Flyway |
+| 데이터 | PostgreSQL · SQLite · Supabase · Firebase |
+| 배포 | AWS · Docker · GitHub Actions · Jenkins · Terraform · Vercel |
+| 테스트 | Playwright · Vitest · pytest |
+| 협업·분석 | Git · Figma · Amplitude |
 
 ## 학력
 
